@@ -518,7 +518,7 @@ export const experienceTimeline = [
   company: "NexWorld",
   period: "[Joining Month] 2026 – Present",
   status: "Current Role",
-  location: "Remote, India",
+  location: "Remote, UAE",
   summary:
     "Working as a Freelance Full Stack Software Engineer at NexWorld, independently designing, developing, deploying, and maintaining production-grade business applications across the travel, insurance, and luxury fragrance industries. Managing the complete software development lifecycle, from system architecture to cloud infrastructure and production maintenance.",
   highlights: [
