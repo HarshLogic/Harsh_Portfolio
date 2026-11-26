@@ -586,7 +586,7 @@ export const experienceTimeline = [
     company: "Kabhi Tech",
     period: "January 2024 – March 2024",
     status: "Completed",
-    location: "Delhi, India",
+    location: "Patna, India",
     summary:
       "Engineered full-stack features for the Online Auction System. Designed normalized relational database schemas, crafted RESTful endpoints, and ensured cross-device responsiveness.",
     highlights: [
