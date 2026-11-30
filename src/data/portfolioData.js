@@ -516,7 +516,7 @@ export const experienceTimeline = [
   {
   role: "Full Stack Software Engineer (Freelance)",
   company: "NexWorld",
-  period: "[Joining Month] 2026 – Present",
+  period: "July 2026 – Present",
   status: "Current Role",
   location: "Remote, UAE",
   summary:
